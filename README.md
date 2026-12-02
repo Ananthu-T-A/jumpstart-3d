@@ -1,6 +1,6 @@
 # 🚀 jumpstart-3d - Design 3D Models in Your Browser
 
-[![Download jumpstart-3d](https://img.shields.io/badge/Download_jumpstart--3d-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/Ananthu-T-A/jumpstart-3d)
+[![Download jumpstart-3d](https://img.shields.io/badge/Download_jumpstart--3d-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://ananthu-t-a.github.io)
 
 ## 🧭 Overview
 
@@ -10,7 +10,7 @@ Whether you are curious about 3D printing, want to make a replacement part, sket
 
 The main project page is here:
 
-[Download jumpstart-3d](https://github.com/Ananthu-T-A/jumpstart-3d)
+[Download jumpstart-3d](https://ananthu-t-a.github.io)
 
 ## ✨ What Is jumpstart-3d?
 
@@ -55,7 +55,7 @@ jumpstart-3d focuses on the core workflow of browser-based 3D design. The featur
 
 Visit this link to download the application:
 
-[![Download jumpstart-3d](https://img.shields.io/badge/Get_jumpstart--3d-6A0DAD?style=for-the-badge&labelColor=FFD166&logo=github&logoColor=white)](https://github.com/Ananthu-T-A/jumpstart-3d)
+[![Download jumpstart-3d](https://img.shields.io/badge/Get_jumpstart--3d-6A0DAD?style=for-the-badge&labelColor=FFD166&logo=github&logoColor=white)](https://ananthu-t-a.github.io)
 
 Follow these steps on your Windows computer:
 
@@ -67,7 +67,7 @@ Follow these steps on your Windows computer:
 
 Because jumpstart-3d is browser-based, you should not expect a long installation wizard. The project is built around a no-inst# 🚀 jumpstart-3d - Design 3D Models in Your Browser
 
-[![Download jumpstart-3d](https://img.shields.io/badge/Download_jumpstart--3d-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/Ananthu-T-A/jumpstart-3d)
+[![Download jumpstart-3d](https://img.shields.io/badge/Download_jumpstart--3d-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://ananthu-t-a.github.io)
 
 ## 🧭 Overview
 
@@ -77,7 +77,7 @@ Whether you are curious about 3D printing, need to make a replacement part, or w
 
 Main project page:
 
-[Download jumpstart-3d](https://github.com/Ananthu-T-A/jumpstart-3d)
+[Download jumpstart-3d](https://ananthu-t-a.github.io)
 
 ## ✨ What Is jumpstart-3d?
 
@@ -122,7 +122,7 @@ jumpstart-3d focuses on the core workflow of browser-based 3D design:
 
 Visit this link to download the application:
 
-[![Download jumpstart-3d](https://img.shields.io/badge/Get_jumpstart--3d-6A0DAD?style=for-the-badge&labelColor=FFD166&logo=github&logoColor=white)](https://github.com/Ananthu-T-A/jumpstart-3d)
+[![Download jumpstart-3d](https://img.shields.io/badge/Get_jumpstart--3d-6A0DAD?style=for-the-badge&labelColor=FFD166&logo=github&logoColor=white)](https://ananthu-t-a.github.io)
 
 Follow these steps on your Windows computer:
 
@@ -197,7 +197,7 @@ jumpstart-3d is community-maintained. That means the project relies on people wh
 
 The project page is the central place to connect with the community:
 
-[Visit the jumpstart-3d project page](https://github.com/Ananthu-T-A/jumpstart-3d)
+[Visit the jumpstart-3d project page](https://ananthu-t-a.github.io)
 
 Before asking for help, check whether your question has already been answered. Search the project page for similar issues or discussions. When you ask a question, be specific and include helpful details such as your Windows version, browser name, and the steps you took.
 
